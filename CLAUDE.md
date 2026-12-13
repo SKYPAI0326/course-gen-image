@@ -16,4 +16,4 @@
    - 連往其他課程：使用 `https://skypai0326.github.io/courses/courses/<other-slug>/...`（若對方已拆倉會自動轉址，不需回頭改寫）。
    - `<link rel="canonical">`（與 `og:url`）：必須指向 `https://skypai0326.github.io/course-gen-image/...`。
 4. **密碼關卡相容性**：若本課頁面採用頁內 inline SHA-256 + `sessionStorage` 關卡，因與 `skypai0326.github.io` 同源，維持既有實作即可正常運作。
-5. **設計規範與驗證工具**：若需查閱共用設計規範（`_規範/design-tokens.md`）、課程大綱（`_outlines/gen-image.md`）或執行頁面規範檢查（`docs/lint-page.py`），可先從本機舊 `courses` 倉庫唯讀參考。
+5. **大綱、教案與設計規範**：本課之課程大綱（`_outlines/`）與教案（`_lessons/gen-image/`）已隨拆倉一併遷入本倉庫，請以本倉為準；共用設計規範（`_規範/design-tokens.md`）與全站檢查工具（`docs/lint-page.py`）仍可從本機舊 `courses` 倉庫唯讀參考。
